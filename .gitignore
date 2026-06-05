@@ -1,0 +1,62 @@
+# Environment
+.env
+.env.local
+.venv/
+venv/
+.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Test / Coverage
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.tox/
+.nox/
+
+# Lint
+.mypy_cache/
+.ruff_cache/
+.ruff_cache/
+*.lint
+
+# Data / Logs
+data/
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Build artifacts
+*.whl
+*.tar.gz
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific (round metadata - NOT project artifacts)
+score.json
+progress.txt
+task.json
